@@ -1,6 +1,4 @@
 #VARIABLES
-managerdomain=bidmachine.io
-
 
 # 152MEDIA.INFO
 152media.info, 152M698, RESELLER
