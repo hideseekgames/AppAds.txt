@@ -575,6 +575,7 @@ anzu.io, 6a3919f2db8ef8bc74b8fae8, RESELLER, 1c1b7acf4992136c
 anzu.io, 6989f260a43f6cb31227aa7d, RESELLER, 1c1b7acf4992136c
 anzu.io, 6a5e05f4e387a980826e2b22, RESELLER, 1c1b7acf4992136c
 anzu.io, 69539c978f0e5ae09b63f880, RESELLER
+anzu.io, 6971f3a9795f3bd730fbe69d, RESELLER, 1c1b7acf4992136c
 
 # AOL.COM
 aol.com, 59025, RESELLER, e1a5b5b6e3255540
@@ -610,6 +611,7 @@ app-stock.com, 690331, RESELLER, ed8c126ea5971415
 app-stock.com, 562114, RESELLER, ed8c126ea5971415
 app-stock.com, 155886, RESELLER, ed8c126ea5971415
 app-stock.com, 982441, RESELLER, ed8c126ea5971415
+app-stock.com, 754634, RESELLER
 
 # APPADS.IN
 appads.in, 106246, RESELLER
@@ -1445,6 +1447,7 @@ dauup.com, 34226, RESELLER
 dauup.com, 34222, RESELLER
 dauup.com, 34109, RESELLER
 dauup.com, 34138, RESELLER, 4daba13e2b0dfd92
+dauup.com, 34141, RESELLER
 
 # DECENTERADS.COM
 decenterads.com, 301703, RESELLER
@@ -1569,6 +1572,7 @@ eskimi.com, 2020001293, RESELLER
 eskimi.com, 2020001173, RESELLER
 eskimi.com, 2020001222, RESELLER
 eskimi.com, 2020001129, RESELLER
+eskimi.com, 2020001285, RESELLER
 
 # EXCHANGE.LOYAL.APP
 exchange.loyal.app, AJxF6R76a9M6CaTvK, RESELLER
@@ -2772,6 +2776,7 @@ ogury.com, 260f8f9c-5adc-46ca-9418-ed6ad8948af7, RESELLER
 ogury.com, 883d640a-a9c1-4b9c-bacc-1ffcf6a60f46, RESELLER
 ogury.com, 065d4ff5-a269-44be-9634-9d4d7af2dfc3, RESELLER
 ogury.com, 8bd1f9d4-92fd-4819-aa00-688d37e4d2ce, RESELLER
+ogury.com, dc51eb2f-0736-4fc0-bafc-87802d0f9b63, DIRECT
 
 # OKO.UK
 oko.uk, a6df4602-9b73-4107-b9e4-25483965d353, DIRECT
@@ -3150,6 +3155,7 @@ programmaticx.ai, 6001110, RESELLER, b42d42eb28400efa
 programmaticx.ai, 100451, RESELLER, b42d42eb28400efa
 programmaticx.ai, 6000123, RESELLER, b42d42eb28400efa
 programmaticx.ai, 102002, RESELLER, b42d42eb28400efa
+programmaticx.ai, 697561, RESELLER, b42d42eb28400efa
 
 # PUBEASY.IO
 pubeasy.io, 110039, RESELLER
@@ -3430,6 +3436,7 @@ pubmatic.com, 167176, RESELLER, 5d62403b186f2ace
 pubmatic.com, 166063, RESELLER, 5d62403b186f2ace
 pubmatic.com, 158753, RESELLER, 5d62403b186f2ace
 pubmatic.com, 168040, RESELLER, 5d62403b186f2ace
+pubmatic.com, 168439, RESELLER, 5d62403b186f2ace
 
 # PUBNATIVE.NET
 pubnative.net, 1006955, RESELLER, d641df8625486a7b
@@ -3635,6 +3642,7 @@ richaudience.com, PhapJDMZw9, RESELLER
 richaudience.com, 4AoWPWXbVu, RESELLER
 richaudience.com, JAHJ4YZq4O, RESELLER
 richaudience.com, H5gc9Aa862, RESELLER
+richaudience.com, uZBUkzcLJe, RESELLER
 
 # RISECODES.COM
 risecodes.com, 66fab6981efdb80001a3dadc, RESELLER
@@ -3877,6 +3885,7 @@ rubiconproject.com, 26000, RESELLER, 0bfd66d529a55807
 rubiconproject.com, 17912, RESELLER, 0bfd66d529a55807
 rubiconproject.com, 21310, RESELLER, 0bfd66d529a55807
 rubiconproject.com, 28433, RESELLER, 0bfd66d529a55807
+rubiconproject.com, 25198, RESELLER, 0bfd66d529a55807
 
 # SABIO.US
 sabio.us, 100092, RESELLER, 96ed93aaa9795702
@@ -4036,6 +4045,7 @@ sharethrough.com, 3160, RESELLER, d53b998a7bd4ecd2
 sharethrough.com, 3713, RESELLER, d53b998a7bd4ecd2
 sharethrough.com, 3837, RESELLER, d53b998a7bd4ecd2
 sharethrough.com, 4568, RESELLER, d53b998a7bd4ecd2
+sharethrough.com, 4537, RESELLER, 060d053dcf45cbf3
 
 # SHINKA.COM
 shinka.com, 1000001, RESELLER
@@ -4219,6 +4229,7 @@ smartadserver.com, 4959, RESELLER
 smartadserver.com, 5881, RESELLER
 smartadserver.com, 5884, RESELLER
 smartadserver.com, 3837, RESELLER, 060d053dcf45cbf3
+smartadserver.com, 4537, RESELLER, 060d053dcf45cbf3
 
 # SMARTBID.AI
 smartbid.ai, SMB50005, RESELLER, 12a9c44f6d26cbe1
@@ -4541,6 +4552,7 @@ thebrave.io, 9840732, DIRECT, c25b2154543746ac
 thebrave.io, 1234831, RESELLER, c25b2154543746ac
 thebrave.io, 1234679, RESELLER, c25b2154543746ac
 thebrave.io, 1234587, RESELLER, c25b2154543746ac
+thebrave.io, 1234746, RESELLER, c25b2154543746ac
 
 # THEIMPACT.DIGITAL
 theimpact.digital, 321462, RESELLER
@@ -4709,6 +4721,7 @@ toponad.com, 1671b3b97a194d, RESELLER, 1d49fe424a1a456d
 toponad.com, 168e8e975a9639, RESELLER, 1d49fe424a1a456d
 toponad.com, 1691ecc03d4e78, RESELLER, 1d49fe424a1a456d
 toponad.com, 1691ec988d2c4e, RESELLER, 1d49fe424a1a456d
+toponad.com, 16719c20554a4f, RESELLER, 1d49fe424a1a456d
 
 # TPMN.IO
 tpmn.io, 415, RESELLER
@@ -4822,6 +4835,7 @@ triplelift.com, 11929, RESELLER, 6c33edb13117fd86
 triplelift.com, 13567, RESELLER, 6c33edb13117fd86
 triplelift.com, 14705, RESELLER, 6c33edb13117fd86
 triplelift.com, 14833, RESELLER, 6c33edb13117fd86
+triplelift.com, 14705-EB, RESELLER
 
 # TRITONDIGITAL.COM
 tritondigital.com, 106423, RESELLER, 19b4454d0b87b58b
@@ -5092,6 +5106,7 @@ video.unrulymedia.com, 1200765299, RESELLER, 98c21ef9a666c68b
 video.unrulymedia.com, 311396600, RESELLER, 98c21ef9a666c68b
 video.unrulymedia.com, 841707281, RESELLER, 98c21ef9a666c68b
 video.unrulymedia.com, 999195703, RESELLER, 98c21ef9a666c68b
+video.unrulymedia.com, 533898005, RESELLER
 
 # VIDEOHEROES.TV
 videoheroes.tv, 212428, RESELLER, 064bc410192443d8
@@ -5360,6 +5375,7 @@ zmaticoo.com, 5135199, RESELLER
 zmaticoo.com, 114122, RESELLER
 zmaticoo.com, 5135981, RESELLER
 zmaticoo.com, 5135969, RESELLER
+zmaticoo.com, 5135992, RESELLER
 
 # ZOOMD.COM
 zoomd.com, 88478941, RESELLER
