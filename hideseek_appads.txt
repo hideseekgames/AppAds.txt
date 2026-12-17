@@ -627,6 +627,7 @@ appaspire.com, 97515, RESELLER
 
 # APPLOVIN.COM
 applovin.com, 90121cd0099f6ee5e8d84d6e09b1d3dd, DIRECT
+applovin.com, e113831b7f86985a5bde79929184bf4e, DIRECT
 
 # APPNERVE.COM
 appnerve.com, 187287, RESELLER
@@ -4628,6 +4629,7 @@ themediagrid.com, 6RYAUJ, RESELLER, 9fac4a4a87c2a44f
 themediagrid.com, IOSRAB, RESELLER, 9fac4a4a87c2a44f
 themediagrid.com, 1S5LGU, RESELLER, 9fac4a4a87c2a44f
 themediagrid.com, 29IN8P, RESELLER, 9fac4a4a87c2a44f
+themediagrid.com, HW1PGR, RESELLER, 9fac4a4a87c2a44f
 
 # THEMEDIASENSE.COM
 themediasense.com, 100008, RESELLER
